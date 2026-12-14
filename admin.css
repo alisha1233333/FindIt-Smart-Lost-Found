@@ -1,0 +1,22 @@
+/* FindIt - Admin panel styles */
+.acards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.acards .stat{margin:0;padding:14px}
+.acards .stat b{font-size:24px}
+.atabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.atabs button{border:1px solid var(--bd);background:var(--bg);color:var(--tx);padding:7px 16px;border-radius:99px;font:600 13px Poppins,sans-serif;cursor:pointer}
+.atabs button.on{background:var(--pr);border-color:var(--pr);color:#fff}
+.arow{display:flex;gap:14px;align-items:center;border:1px solid var(--bd);border-radius:14px;padding:12px;margin-bottom:10px;background:var(--bg)}
+.arow img{width:84px;height:84px;object-fit:cover;border-radius:10px;flex:none}
+.arow .noimg{width:84px;height:84px;border-radius:10px;border:1px dashed var(--bd);display:grid;place-items:center;flex:none;color:var(--mu);font-size:11px}
+.arow .info{flex:1;min-width:0}
+.arow h4{margin:4px 0 2px;font-size:15px}
+.abtn{display:flex;gap:6px;flex-wrap:wrap}
+.abtn button{border:0;border-radius:8px;padding:7px 12px;font:600 12px Poppins,sans-serif;cursor:pointer;color:#fff}
+.abtn .ap{background:#16a34a}.abtn .rj{background:#d97706}.abtn .dl{background:#dc2626}
+.tag.pending{background:#f59e0b22;color:#f59e0b}
+.tag.approved{background:#12a15022;color:var(--ok)}
+.tag.rejected{background:#e5484d22;color:#e5484d}
+.alog{max-width:380px;margin:0 auto;text-align:center}
+.alog input{margin:14px 0}
+.aout{float:right;background:none;border:1px solid var(--bd);color:var(--mu);border-radius:10px;padding:6px 12px;font:600 12px Poppins,sans-serif;cursor:pointer}
+@media(max-width:760px){.acards{grid-template-columns:1fr 1fr}.arow{flex-wrap:wrap}}

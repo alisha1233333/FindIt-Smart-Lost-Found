@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- FindIt – Smart Lost & Found System | Author: Aleesha Akram (INFT242101029) | KFUEIT, BSIT-6A | 2026 -->
+<html lang="en"><head><meta charset="utf-8"><title>FindIt – Smart Lost & Found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css"></head><body>
+
+<!-- NAVBAR -->
+<nav class="top"><div class="w"><a class="logo" href="#home"><span class="mk"></span>Find<b>It</b></a><button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links" id="links"><a href="#home" data-p="home">Home</a><a href="#lost" data-p="lost">Report Lost</a><a href="#found" data-p="found">Report Found</a><a href="#browse" data-p="browse">Browse</a><a href="#about" data-p="about">About &amp; Contact</a></div></div></nav>
+
+<!-- PAGES: splash, home, lost, found, browse, about, admin -->
+<main>
+<div class="page" id="p-splash"><div class="sp"><i class="fl" style="left:8%;top:18%">👛</i><i class="fl" style="right:10%;top:14%;animation-delay:1s">🔑</i><i class="fl" style="left:14%;bottom:16%;animation-delay:2s">🪪</i><i class="fl" style="right:12%;bottom:20%;animation-delay:.5s">📱</i>
+<div class="spc"><div class="mk big"></div><div class="un2 un"></div><div class="rule"></div><h1 class="sh">Find<span>It</span></h1><p class="st">Smart Lost &amp; Found System</p><p class="sd">Report lost belongings, upload a photo and let AI match them with items found across campus.</p>
+<a class="gold" href="#home">Get Started →</a></div></div></div>
+<div class="page" id="p-home">
+<div class="hero"><div class="w"><div><span class="pill">✨ AI-powered • University Campus</span>
+<h1>Lost something on campus? <span>Let AI find it.</span></h1><p>Upload a photo of your lost wallet, keys or ID card and FindIt instantly matches it with items found around the university.</p>
+<div class="btns"><a class="btn" href="#lost">I Lost Something</a><a class="btn o" href="#found">I Found Something</a></div></div>
+<div class="art"><svg viewBox="0 0 400 340" fill="none"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14307a"/><stop offset="1" stop-color="#4ade80"/></linearGradient><clipPath id="cp"><rect x="20" y="20" width="360" height="300" rx="36"/></clipPath></defs>
+<rect x="20" y="20" width="360" height="300" rx="36" fill="url(#g1)"/><g clip-path="url(#cp)"><circle cx="330" cy="60" r="70" fill="#fff" opacity=".1"/><circle cx="60" cy="300" r="80" fill="#fff" opacity=".1"/></g>
+<rect x="60" y="150" width="130" height="90" rx="14" fill="#7a4a28"/><rect x="60" y="150" width="130" height="26" rx="14" fill="#5d3519"/><rect x="160" y="190" width="30" height="24" rx="6" fill="#e6c27a"/>
+<rect x="215" y="120" width="110" height="70" rx="10" fill="#fff"/><rect x="225" y="132" width="34" height="40" rx="6" fill="#c9d4ff"/><rect x="268" y="135" width="46" height="7" rx="3" fill="#8e9ad8"/><rect x="268" y="150" width="36" height="7" rx="3" fill="#c9d0ee"/>
+<circle cx="250" cy="250" r="22" stroke="#e8ecf4" stroke-width="9"/><rect x="268" y="244" width="52" height="12" rx="4" fill="#e8ecf4"/><rect x="300" y="256" width="8" height="14" fill="#e8ecf4"/>
+<circle cx="170" cy="130" r="52" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="10"/><rect x="208" y="170" width="16" height="64" rx="8" transform="rotate(-40 208 170)" fill="#fff"/></svg>
+<div class="float" style="top:8%;right:-2%">✅ 94% match found</div><div class="float" style="bottom:6%;left:-2%">📍 Library • 2 min ago</div></div></div></div>
+<div class="w"><div class="stats"><div class="stat"><b>1,240+</b><span>Items returned</span></div><div class="stat"><b>92%</b><span>Match accuracy</span></div><div class="stat"><b>&lt; 5s</b><span>Match time</span></div><div class="stat"><b>24/7</b><span>Always available</span></div></div>
+<section><h2 class="t">How it works</h2><p class="sub">Three simple steps to get your item back</p>
+<div class="steps"><div class="step"><div class="ic">📸</div><h3>1. Upload</h3><p>Report your lost item with a photo and a short description.</p></div><div class="step"><div class="ic">🤖</div><h3>2. AI Matches</h3><p>Our engine compares colours, text and category with found items.</p></div><div class="step"><div class="ic">🎉</div><h3>3. Get it back</h3><p>See the best match and collect it from the given location.</p></div></div></section>
+<section><h2 class="t">Recently found</h2><p class="sub">Is one of these yours?</p><div class="grid" id="feat"></div><div style="text-align:center;margin-top:22px"><a class="btn o" href="#browse">View all items →</a></div></section>
+<div class="cta"><h2>Lost something today?</h2><p>Report it in under a minute and let AI do the searching.</p><a class="btn" href="#lost">Report Lost Item</a></div></div></div>
+
+<div class="page" id="p-lost"><div class="ban"><div class="w"><h2>Report a Lost Item</h2><p>Add details and a photo – our AI will find the closest matches.</p></div></div>
+<div class="w"><div class="box"><div class="cols"><div id="lostForm"></div><div id="res"><div class="empty">🔎<br>Your AI match results will appear here.<br><small>Tip: press “Load demo item”.</small></div></div></div></div></div></div>
+
+<div class="page" id="p-found"><div class="ban"><div class="w"><h2>Report a Found Item</h2><p>Help a fellow student – submit the item you found.</p></div></div>
+<div class="w"><div class="box" style="max-width:560px;margin-inline:auto"><div id="foundForm"></div><div id="fres"></div></div></div></div>
+
+<div class="page" id="p-browse"><div class="ban"><div class="w"><h2>Browse Items</h2><p>All approved lost &amp; found reports in one place.</p></div></div>
+<div class="w"><div class="box"><input id="q" placeholder="🔍 Search items, places…" oninput="render()"><div class="chips" id="tchips"></div><div class="chips" id="chips" style="margin-top:0"></div><div class="grid" id="grid"></div></div></div></div>
+
+<div class="page" id="p-about"><div class="ban"><div class="w"><h2>About &amp; Contact</h2><p>Making campus life a little less stressful.</p></div></div>
+<div class="w"><section><div class="cols"><div><h2 style="margin-top:0">About FindIt</h2><p style="color:var(--mu)">FindIt is a smart lost &amp; found system for universities. Students upload photos of lost or found items and an image-matching engine suggests the best matches using colour features, description and category.</p><p style="color:var(--mu)">Every report is checked by an admin before it appears publicly.</p>
+<h3>FAQ</h3><details><summary>How does matching work?</summary><p>We compare image colour features, text keywords and category to give a match percentage.</p></details><details><summary>Why is my report not visible?</summary><p>New reports are first reviewed by the admin and appear in Browse after approval.</p></details><details><summary>Where do I collect my item?</summary><p>From the location mentioned in the result, usually the Security Office.</p></details></div>
+<div class="box" style="margin-top:0"><h3 style="margin-top:0">Contact us</h3><div id="cf"><label class="l">Name</label><input><label class="l">Email</label><input type="email"><label class="l">Message</label><textarea rows="4"></textarea><button class="btn" style="margin-top:14px" onclick="document.getElementById('cf').innerHTML='<div class=empty>✅ Thanks! We will get back to you soon.</div>'">Send message</button></div></div></div></section></div></div>
+
+<div class="page" id="p-admin"><div class="ban"><div class="w"><h2>Admin Panel</h2><p>Review reports and approve them for the public.</p></div></div>
+<div class="w"><div class="box" id="adm"></div></div></div>
+</main>
+
+<!-- FOOTER -->
+<footer><div class="w"><div class="f"><div><div class="logo"><span class="mk"></span>Find<b>It</b></div><p class="mu"><span class="un"></span> • Smart Lost &amp; Found System</p></div><div><b>Pages</b><a href="#home">Home</a><a href="#browse">Browse</a><a href="#about">About</a></div><div><b>Report</b><a href="#lost">Lost item</a><a href="#found">Found item</a><a href="#admin">Admin</a></div></div><small>© 2026 FindIt • Semester Project, BSIT-6A, KFUEIT<br>Developed by <b>Aleesha Akram</b> (INFT242101029) &amp; Sana Solangi (INFT242101023) • Supervisor: Mr. Huzaifa Maqbool<br><i style="font-family:'Playfair Display',Georgia,serif;font-size:17px">— Aleesha Akram</i></small></div></footer>
+
+<script src="images.js"></script>
+<script src="script.js"></script></body></html>
